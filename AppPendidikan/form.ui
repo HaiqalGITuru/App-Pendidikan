@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>Main</class>
+ <widget class="QMainWindow" name="Main">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>426</width>
+    <height>399</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>Main</string>
+  </property>
+  <widget class="QWidget" name="centralwidget"/>
+  <widget class="QMenuBar" name="menubar">
+   <property name="geometry">
+    <rect>
+     <x>0</x>
+     <y>0</y>
+     <width>426</width>
+     <height>17</height>
+    </rect>
+   </property>
+   <widget class="QMenu" name="menuForm_Pendidikan">
+    <property name="title">
+     <string>Form Pendidikan</string>
+    </property>
+    <addaction name="actionForm_Nilai"/>
+    <addaction name="actionForm_Sisa"/>
+    <addaction name="actionForm_Jadwal"/>
+    <addaction name="actionForm_Mapel"/>
+    <addaction name="actionForm_Kelas"/>
+    <addaction name="actionForm_Guru"/>
+   </widget>
+   <addaction name="menuForm_Pendidikan"/>
+  </widget>
+  <widget class="QStatusBar" name="statusbar"/>
+  <action name="actionForm_Nilai">
+   <property name="text">
+    <string>Form Nilai</string>
+   </property>
+  </action>
+  <action name="actionForm_Sisa">
+   <property name="text">
+    <string>Form Siswa</string>
+   </property>
+  </action>
+  <action name="actionForm_Jadwal">
+   <property name="text">
+    <string>Form Jadwal</string>
+   </property>
+  </action>
+  <action name="actionForm_Mapel">
+   <property name="text">
+    <string>Form Mapel</string>
+   </property>
+  </action>
+  <action name="actionForm_Kelas">
+   <property name="text">
+    <string>Form Kelas</string>
+   </property>
+  </action>
+  <action name="actionForm_Guru">
+   <property name="text">
+    <string>Form Guru</string>
+   </property>
+  </action>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
